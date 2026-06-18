@@ -10,9 +10,9 @@ const Counter = () => {
     <div>
       <h1>Counter: {count}</h1>
 
-      <button onClick={() => dispatch(increment())}> Plus+ </button>
+      <button onClick={() => dispatch(increment())}> Plus1+ </button>
 
-      <button onClick={() => dispatch(decrement())}> Minus- </button>
+      <button onClick={() => dispatch(decrement())}> Minus2- </button>
 
     </div>
   )
